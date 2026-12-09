@@ -1,0 +1,34 @@
+body {
+  background-color: #000000;
+  color: #00ff00;
+  font-family: "Courier New", monospace;
+  text-align: center;
+  margin: 0;
+  padding: 40px 20px;
+}
+
+h1 {
+  text-shadow: 0 0 10px #00ff00;
+  letter-spacing: 4px;
+}
+
+a {
+  display: inline-block;
+  color: #32cd32;
+  background-color: transparent;
+  border: 2px solid #32cd32;
+  padding: 10px 28px;
+  margin: 10px;
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  box-shadow: 0 0 8px #32cd32, inset 0 0 8px rgba(50, 205, 50, 0.3);
+  clip-path: polygon(10px 0, 100% 0, calc(100% - 10px) 100%, 0 100%);
+  transition: all 0.2s ease;
+}
+
+a:hover {
+  background-color: #32cd32;
+  color: #000000;
+  box-shadow: 0 0 20px #32cd32;
+}
